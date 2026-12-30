@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>오늘의 반짝반짝 할 일 계획서</title>
+
+    <!-- CSS 디자인 파일 연결 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- 위쪽 제목 -->
+        <header class="header">
+            <div class="sun">☀️</div>
+            <p class="small-title">MY HAPPY DAILY PLAN</p>
+
+            <h1>오늘의 할 일 계획서 🌈</h1>
+
+            <p class="subtitle">
+                오늘도 하나씩 해내는 멋진 하루!
+            </p>
+        </header>
+
+        <!-- 날짜 표시 -->
+        <section class="date-card">
+            <span>📅 오늘의 날짜</span>
+            <strong id="todayDate"></strong>
+        </section>
+
+        <!-- 진행 상황 -->
+        <section class="progress-card">
+
+            <h2>🌟 오늘의 달성률</h2>
+
+            <div class="progress-info">
+                <span id="progressText">0개 완료!</span>
+                <span id="progressPercent">0%</span>
+            </div>
+
+            <!-- 무지개 진행 게이지 -->
+            <div class="progress-background">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="progressMessage">
+                첫 번째 할 일을 시작해 볼까?
+            </p>
+
+        </section>
+
+        <!-- 할 일 입력 -->
+        <section class="todo-card">
+
+            <h2>📝 오늘 할 일 적기</h2>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="todoInput"
+                    placeholder="오늘 무엇을 할까요?"
+                    maxlength="60"
+                >
+
+                <button id="addButton">
+                    추가하기 +
+                </button>
+            </div>
+
+            <!-- 할 일 목록 -->
+            <ul id="todoList">
+
+                <!-- 처음 보여줄 예시 할 일 -->
+                <li class="todo-item">
+                    <label>
+                        <input type="checkbox" class="todo-check">
+                        <span>아침 먹기 🍞</span>
+                    </label>
+                    <button class="delete-button">삭제</button>
+                </li>
+
+                <li class="todo-item">
+                    <label>
+                        <input type="checkbox" class="todo-check">
+                        <span>책 10분 읽기 📚</span>
+                    </label>
+                    <button class="delete-button">삭제</button>
+                </li>
+
+                <li class="todo-item">
+                    <label>
+                        <input type="checkbox" class="todo-check">
+                        <span>방 정리하기 🧸</span>
+                    </label>
+                    <button class="delete-button">삭제</button>
+                </li>
+
+            </ul>
+
+            <p class="empty-message" id="emptyMessage">
+                아직 할 일이 없어요. 하나 추가해 볼까요? 💕
+            </p>
+
+        </section>
+
+        <!-- 칭찬 메시지 -->
+        <section class="praise-card">
+
+            <div class="praise-emoji" id="praiseEmoji">
+                🐰
+            </div>
+
+            <h2 id="praiseTitle">
+                오늘도 파이팅!
+            </h2>
+
+            <p id="praiseText">
+                작은 시작도 정말 멋진 일이야!
+            </p>
+
+        </section>
+
+        <!-- 오늘의 응원 문구 -->
+        <footer>
+            <p>💗 하루하루 조금씩 성장하는 나를 응원해!</p>
+            <p class="footer-small">Made with Love & Rainbow 🌈</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript 기능 파일 연결 -->
+    <script src="script.js"></script>
+
+</body>
+</html>
